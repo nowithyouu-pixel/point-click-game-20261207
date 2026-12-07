@@ -1,0 +1,13 @@
+/* The Rainy Study — presentation only. The whole game is drawn on one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14100c; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  overflow: hidden;
+}
+#stage { width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; position: relative; }
+#game { width: 100%; height: 100%; display: block; cursor: default;
+  box-shadow: 0 0 60px rgba(0, 0, 0, .8); background: #1d1712; }
+#fallback { color: #e8dcc3; text-align: center; padding: 2rem; }
+#fallback h1 { font-weight: normal; letter-spacing: .12em; }
